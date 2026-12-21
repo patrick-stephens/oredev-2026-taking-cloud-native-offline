@@ -72,7 +72,7 @@ repos:
         args: [--severity=warning]
 
   - repo: https://github.com/DavidAnson/markdownlint-cli2
-    rev: 341e2a331ba578029e66c2e01183e7a6b5ca9ab4  # frozen: v0.24.0
+    rev: d4df4cec471ce155946474590d7b95920f623ccb  # frozen: v0.24.2
     hooks:
       - id: markdownlint-cli2
 
@@ -83,23 +83,23 @@ repos:
         args: [--strict]
 
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: 38bfb07c0c64c304f47eb52090f8288150c77730  # frozen: v0.17.1
+    rev: 38633d9dcfcefeec97cfd6ca7d3466f08dd696d4  # frozen: v0.17.7
     hooks:
       - id: ruff-check
       - id: ruff-format
 
   - repo: https://github.com/AleksaC/hadolint-py
-    rev: 6e7504451511eaeb62a3e7f14d63b0296cbf86eb  # frozen: v2.15.1
+    rev: 8a53051b5623bd74fe751b7865ed9407f4d59911  # frozen: v2.16.1
     hooks:
       - id: hadolint
 
   - repo: https://github.com/golangci/golangci-lint
-    rev: 49ff9b7f5e2eca29d113af14fbf722b87b22b50a  # frozen: v2.15.0
+    rev: 4142a21e995c290ebc506d2009f7d12be660f01d  # frozen: v2.16.0
     hooks:
       - id: golangci-lint-fmt
 
   - repo: https://github.com/python-jsonschema/check-jsonschema
-    rev: 4f85d46a92dc17713078e5de73f8a13190edf6fc  # frozen: 0.38.2
+    rev: 5cd68003238a7d47422b94d96a5fa492667cc92c  # frozen: 0.40.0
     hooks:
       - id: check-compose-spec
       - id: check-dependabot
@@ -107,12 +107,12 @@ repos:
 
   # Actively maintained fork of rhysd/actionlint.
   - repo: https://github.com/kjanat/actionlint
-    rev: 08bb2c4f0d039744455b87aef1c647fb8b66d37b  # frozen: v1.17.0
+    rev: 220b76cfa568e00ed8b3c476898f849a722b88e2  # frozen: v1.17.1
     hooks:
       - id: actionlint
 
   # Workflow security audit; .github/zizmor.yml also requires SHA-pinned actions.
   - repo: https://github.com/zizmorcore/zizmor-pre-commit
-    rev: c92afdf2c6ca336aaa8f39e2bd8d48f62dbd8e1f  # frozen: v1.31.1
+    rev: c7d31dc612dffdd4d3b2f2b88b9660d3ab057ee8  # frozen: v1.33.1
     hooks:
       - id: zizmor
